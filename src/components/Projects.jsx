@@ -27,7 +27,7 @@ export default function Projects() {
 
           <div className="project-links-group">
             <a
-              href="#"
+              href="http://personalfinance.free.nf/"
               target="_blank"
               rel="noopener noreferrer"
               className="project-links live-demo"
@@ -36,7 +36,7 @@ export default function Projects() {
             </a>
 
             <a
-              href="#"
+              href="https://github.com/annu9236"
               target="_blank"
               rel="noopener noreferrer"
               className="project-links github-link"
@@ -73,7 +73,7 @@ export default function Projects() {
             </a>
 
             <a
-              href="#"
+              href="https://github.com/annu9236"
               target="_blank"
               rel="noopener noreferrer"
               className="project-links github-link"
@@ -111,7 +111,7 @@ export default function Projects() {
             </a>
 
             <a
-              href="https://github.com/annu9236/emergency-lens"
+              href="https://github.com/annu9236/emergencyLens-app"
               target="_blank"
               rel="noopener noreferrer"
               className="project-links github-link"

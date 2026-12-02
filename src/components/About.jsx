@@ -8,7 +8,7 @@ export default function About() {
           Hi, I'm <strong>Annu Vishwakarma</strong> — a
           <strong> PHP/Laravel Developer</strong> focused on building
           secure, scalable, and maintainable web applications using
-          <strong> PHP, Laravel, MySQL, and JavaScript</strong>.
+          <strong> PHP, Laravel, MySQL, REST APIs, and JavaScript</strong>.
         </p>
 
         <p>
@@ -29,10 +29,7 @@ export default function About() {
         </p>
 
         <p>
-          Currently, I'm working as a
-          <strong> PHP/Laravel Developer Intern at CodingClave Development LLP</strong>,
-          where I'm gaining hands-on experience with PHP/Laravel development
-          and working on real-world web application requirements.
+          Completed a 4-month internship as a <strong> PHP/Laravel Developer Intern at CodingClave Development LLP </strong>, gaining hands-on experience in PHP, Laravel, and web development. Currently improving my skills through practical projects and seeking new job opportunities.
         </p>
 
         <p>
