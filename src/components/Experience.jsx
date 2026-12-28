@@ -15,7 +15,7 @@ export default function Experience() {
         </p>
 
         <p className="date">
-          July 2026 - October 2026
+          June 2026 - November 2026
         </p>
 
         <ul>
